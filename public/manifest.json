@@ -1,7 +1,7 @@
 {
-  "short_name": "EV Range",
-  "name": "EV Range Tracker",
-  "description": "Track EV range estimates vs actual distance",
+  "short_name": "Metro Commute",
+  "name": "Metro Commute Tracker",
+  "description": "Track metro commute door and delay events with GPS",
   "icons": [
     {
       "src": "favicon.ico",
